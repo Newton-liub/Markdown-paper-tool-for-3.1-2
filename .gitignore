@@ -1,0 +1,70 @@
+# Python 缓存与编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# 虚拟环境与本地 Python 工具目录
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# PyInstaller / 构建产物
+build/
+dist/
+*.log
+
+# 本地 IDE、助手和系统文件
+.vscode/
+.idea/
+.serena/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 环境变量、密钥和凭据
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+credentials*.json
+credential*.json
+secrets*.json
+secret*.json
+*secret*
+*password*
+*passwd*
+*token*
+*apikey*
+*api_key*
+
+# 明确的本地数据目录
+input/
+inputs/
+output/
+outputs/
+export/
+exports/
+private/
+private-data/
+local-data/
+本地数据/
+私密资料/
+个人资料/
+
+# 本地生成的合并文档（示例目录中的参考文件如需提交，请显式 git add）
+总计*.md
+**/总计*.md
